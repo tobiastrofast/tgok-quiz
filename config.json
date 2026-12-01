@@ -1,6 +1,6 @@
 {
   "insamlingAktiv": false,
-  "saveUrl": "",
-  "turnstileSiteKey": "",
-  "integritetsUrl": ""
+  "saveUrl": "https://script.google.com/macros/s/AKfycbxhE7FbYVTczsGZ_fyyr8DDZP9L4N79UCiZjHBr1MaH_zjaaAlLZUYllO-vbF8gpAXu/exec",
+  "turnstileSiteKey": "0x4AAAAAAGa9o0HLIHH_GhAZ",
+  "integritetsUrl": "intergrity.html"
 }
