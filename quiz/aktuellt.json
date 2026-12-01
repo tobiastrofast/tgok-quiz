@@ -1,0 +1,31 @@
+{
+  "id": "prototyp-orientering",
+  "titel": "Upptäck orientering",
+  "beskrivning": "En liten introduktion till kartan och sporten.",
+  "fragor": [
+    {
+      "id": "kontroll",
+      "tema": "Orientering",
+      "fraga": "Vad kallas den orangevita skärmen som markerar en kontroll?",
+      "alternativ": ["Startflagga", "Kontrollskärm", "Målsignal", "Orienteringsprisma"],
+      "rattSvar": 1,
+      "forklaring": "Kontrollskärmen markerar kontrollens plats i terrängen."
+    },
+    {
+      "id": "norr",
+      "tema": "Kartan",
+      "fraga": "Vad hjälper kompassen dig att hitta?",
+      "alternativ": ["Norr", "Avståndet till målet", "Din starttid", "Vem som vann"],
+      "rattSvar": 0,
+      "forklaring": "Kompassnålen hjälper dig att hitta norr och passa kartan."
+    },
+    {
+      "id": "stigar",
+      "tema": "Kartan",
+      "fraga": "Vilken färg används normalt för stigar på en orienteringskarta?",
+      "alternativ": ["Blå", "Grön", "Svart", "Lila"],
+      "rattSvar": 2,
+      "forklaring": "Stigar och vägar ritas normalt med svarta linjer."
+    }
+  ]
+}
