@@ -1,0 +1,26 @@
+{
+  "sidtitel": "TGOK Quiz – orientera dig bland frågorna",
+  "logotypAlt": "Tjällmo-Godegårds OK:s logotyp",
+  "namnForstaDel": "TGOK",
+  "namnAndraDel": "Quiz",
+  "slogan": "Ett litet äventyr varje vecka",
+  "klubbnamn": "TJÄLLMO-GODEGÅRDS OK",
+  "rubrik": "Orientera dig",
+  "rubrikBetoning": "bland frågorna!",
+  "introduktion": "Testa dina kunskaper om orientering, kartor och natur. Var med, lär dig något nytt och prova igen hur många gånger du vill.",
+  "fordelar": [
+    { "symbol": "⌁", "text": "Nya teman att upptäcka" },
+    { "symbol": "◎", "text": "För hela familjen" },
+    { "symbol": "↻", "text": "Försök hur många gånger du vill" }
+  ],
+  "quizEtikett": "VECKANS QUIZ",
+  "quizInfo": "{antal} frågor · Prova i din egen takt",
+  "epostEtikett": "Din e-postadress",
+  "epostExempel": "namn@exempel.se",
+  "integritetPrototyp": "Prototypläge: e-post och svar sparas inte eller skickas någonstans.",
+  "integritetAktiv": "Din e-postadress och dina svar skickas till quizets administratör. Cloudflare Turnstile används för att skydda inskicket. Läs integritetsinformationen innan du börjar.",
+  "startknapp": "Starta quiz",
+  "startnotis": "Det viktigaste är att vara med!",
+  "sidfotNamn": "TGOK Quiz",
+  "sidfotText": "Ett quiz för nyfikna orienterare"
+}
