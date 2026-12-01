@@ -169,7 +169,7 @@ function selectAnswer(answerIndex) {
 }
 
 function loadTurnstile() {
-  if (window.turnstile) return Promise.resolve();
+  if (typeof window.turnstile?.render === "function") return Promise.resolve();
   if (turnstileLoading) return turnstileLoading;
   turnstileLoading = new Promise((resolve, reject) => {
     const script = document.createElement("script");
@@ -180,7 +180,7 @@ function loadTurnstile() {
     script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
     script.onload = () => {
       clearTimeout(timeout);
-      if (window.turnstile) resolve();
+      if (typeof window.turnstile?.render === "function") resolve();
       else reject(new Error("Verifieringen kunde inte laddas."));
     };
     script.onerror = () => {
@@ -205,7 +205,7 @@ async function beginVerification() {
     await loadTurnstile();
     if (submission !== attempt) return;
     if (widgetId !== null) window.turnstile.remove(widgetId);
-    widgetId = window.turnstile.render("#turnstile", {
+    widgetId = window.turnstile.render("#turnstile-widget", {
       sitekey: config.turnstileSiteKey,
       action: "quiz_submit",
       callback: token => { if (submission === attempt) saveResult(token); },
@@ -285,7 +285,7 @@ $("restart").addEventListener("click", () => {
     widgetId = null;
   }
   submission = null;
-  $("turnstile").replaceChildren();
+  $("turnstile-widget").replaceChildren();
   show("start");
   $("start-button").focus();
 });
