@@ -2,7 +2,9 @@
 
 En svensk, mobilanpassad statisk quizapp för GitHub Pages. Frågor och startsidetexter ligger i JSON. Rätt eller fel visas direkt; ett felaktigt svar avslöjar inte vilket alternativ som var rätt. Det går att göra flera försök.
 
-**Inte färdig att ta emot personuppgifter:** Insamlingen är avstängd i `config.json`. Ändamål, rättslig grund, lagringstid och hantering av barns deltagande är ännu inte beslutade. Fyll i och granska integritetsinformationen, konfigurera tjänsterna och verifiera hela flödet innan insamlingen aktiveras. Klubben behöver även bedöma kvarstående risker och acceptera dem.
+Se [installationsguiden](SETUP.md) för stegvis konfiguration, testning och avstängning.
+
+**Inte färdig att ta emot personuppgifter:** Insamlingen är avstängd i `config.json`. Föreningen har angett utbildningssyfte, berättigat intresse och ett års lagringstid. Granska och komplettera `intergrity.html`, bedöm den rättsliga grunden och barns deltagande, ordna gallring, konfigurera tjänsterna och verifiera hela flödet innan insamlingen aktiveras. Klubben behöver även bedöma kvarstående risker och acceptera dem.
 
 ## Prova lokalt
 
@@ -18,7 +20,7 @@ En valfri bild anges exempelvis som `"bild": { "src": "bilder/karttecken.png", "
 
 ## Förbered innan insamling aktiveras
 
-1. Besluta och publicera en tillgänglig integritetstext med personuppgiftsansvarig, kontakt, ändamål, rättslig grund, lagringstid, mottagare/biträden, eventuella överföringar och registrerades rättigheter. Bedöm särskilt barns deltagande samt användningen av GitHub Pages, Google och Cloudflare. Säkerställ tillämpliga avtal och informera om databehandlingen. Låt ansvarig granska texten; inga okända uppgifter har fyllts i här.
+1. Granska och komplettera integritetstexten i `intergrity.html`, särskilt mottagare/biträden och eventuella överföringar. Bedöm rättslig grund och intresseavvägning, barns deltagande samt användningen av GitHub Pages, Google och Cloudflare. Säkerställ tillämpliga avtal och informera om databehandlingen. Låt ansvarig granska texten innan insamlingen aktiveras.
 2. Skapa ett privat Google-kalkylark och ett blad som heter `Svar`. Skriv rubrikerna `Tidpunkt`, `Försöks-ID`, `Quiz-ID`, `E-post`, `Fråge-ID`, `Fråga`, `Svar`, `Rätt` i rad 1. Begränsa åtkomst och bestäm rutiner för gallring, incidenter och hantering av registrerades önskemål. Gallring sker **inte** automatiskt.
 3. Skapa ett Cloudflare-konto och en Turnstile-widget. Registrera den faktiska värddomänen för GitHub Pages, exempelvis `anvandare.github.io` utan sökväg. Välj en widget som kan visa en utmaning. Spara den offentliga site key för webbplatsen och den hemliga secret key separat. Gratisnivåer och kvoter kan ändras.
 4. Skapa ett Apps Script-projekt med innehållet i `Code.gs`. Under projektinställningar, lägg till Script Properties `SPREADSHEET_ID` (kalkylarkets ID), `TURNSTILE_SECRET` (hemliga nyckeln) och `TURNSTILE_HOSTNAME` (exakt värdnamn som verifieringen ska rapportera). Lägg aldrig den hemliga nyckeln i repot, i `config.json`, eller i webbläsarkod. Begränsa vem som kan redigera skriptet.
