@@ -1,0 +1,539 @@
+{
+  "titel": "Upptäck orientering",
+  "beskrivning": "Välj en kategori och nivå för att börja.",
+  "fragor": [
+    {
+      "id": "kartan-gron-001",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad betyder det när ett skogsområde är vitt på kartan?",
+      "alternativ": [
+        "Skog där det brukar vara lätt att springa",
+        "Snö",
+        "Tät skog",
+        "Öppen mark"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Vitt visar skog där det brukar vara lätt att springa.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Tänk på att kartan måste kunna visa både tät och gles skog.",
+      "bild": "./bilder/kartutsnitt-farger.svg",
+      "bilAlt": "Förenklat kartutsnitt med vita, gula och gröna ytor samt blå, bruna och svarta tecken."
+    },
+    {
+      "id": "kartan-gron-002",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vilken färg har en öppen äng på kartan?",
+      "alternativ": [
+        "Blå",
+        "Gul",
+        "Brun",
+        "Svart"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Gult visar öppen mark, till exempel en äng.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Tänk på en solig äng utan träd.",
+      "bild": "./bilder/kartutsnitt-farger.svg",
+      "bilAlt": "Förenklat kartutsnitt med vita, gula och gröna ytor samt blå, bruna och svarta tecken."
+    },
+    {
+      "id": "kartan-gron-003",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vilken färg har linjerna som visar backar och höjder (höjdkurvor)?",
+      "alternativ": [
+        "Grön",
+        "Blå",
+        "Svart",
+        "Brun"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Bruna linjer visar hur marken lutar och formar backar.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Tänk på vilken färg jord brukar ha.",
+      "bild": "./bilder/kartutsnitt-farger.svg",
+      "bilAlt": "Förenklat kartutsnitt med vita, gula och gröna ytor samt blå, bruna och svarta tecken."
+    },
+    {
+      "id": "kartan-gron-004",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vilken färg har en bäck på kartan?",
+      "alternativ": [
+        "Brun",
+        "Blå",
+        "Violett",
+        "Grön"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Blått används för vatten, till exempel bäckar och sjöar.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Tänk på vilken färg vatten brukar ha på kartor.",
+      "bild": "./bilder/kartutsnitt-farger.svg",
+      "bilAlt": "Förenklat kartutsnitt med vita, gula och gröna ytor samt blå, bruna och svarta tecken."
+    },
+    {
+      "id": "kartan-gron-005",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vilken färg har små stigar på kartan?",
+      "alternativ": [
+        "Grön",
+        "Blå",
+        "Svart",
+        "Gul"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Stigar ritas med svarta linjer.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Stigar har samma kartfärg som många vägar och stenar.",
+      "bild": "./bilder/kartutsnitt-farger.svg",
+      "bilAlt": "Förenklat kartutsnitt med vita, gula och gröna ytor samt blå, bruna och svarta tecken."
+    },
+    {
+      "id": "kartan-gron-006",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad betyder gröna områden i skogen på kartan?",
+      "alternativ": [
+        "Träd och buskar som gör det svårare att springa",
+        "Vilket håll det blåser åt",
+        "Hur högt marken ligger",
+        "Hur djupt vattnet är"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Grönt visar att växter kan göra det svårare att springa eller se långt.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Tänk på hur det känns att springa bland täta smågranar.",
+      "bild": "./bilder/kartutsnitt-farger.svg",
+      "bilAlt": "Förenklat kartutsnitt med vita, gula och gröna ytor samt blå, bruna och svarta tecken."
+    },
+    {
+      "id": "kartan-gron-007",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar det här karttecknet?",
+      "alternativ": [
+        "Ett träd",
+        "En sten",
+        "En brunn",
+        "En liten höjd"
+      ],
+      "rattSvar": 1,
+      "forklaring": "En svart punkt visar en tydlig sten.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/sten.svg",
+      "bilAlt": "En svart fylld cirkel.",
+      "support": "Tänk på något hårt som kan ligga ensamt i skogen."
+    },
+    {
+      "id": "kartan-gron-008",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad är den grå fyrkanten på sprintkartan?",
+      "alternativ": [
+        "En gräsmatta",
+        "En sjö",
+        "En backe",
+        "Ett hus"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Hus ritas som grå ytor med svart kant.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "support": "Tänk på vad som brukar ha raka väggar och hörn.",
+      "bild": "./bilder/orange-sprint-byggnad.svg",
+      "bilAlt": "En grå rektangel med svart kant."
+    },
+    {
+      "id": "kartan-gron-009",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "På sprintkartan finns en tjock svart mur. Får du klättra över den?",
+      "alternativ": [
+        "Bara på lördagar",
+        "Ja, om du är snabb",
+        "Nej",
+        "Ja, om den är låg"
+      ],
+      "rattSvar": 2,
+      "forklaring": "En mur markerad som förbjuden att passera får inte korsas.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "support": "Tjocka svarta hinder på sprintkartan kan betyda stopp.",
+      "bild": "./bilder/orange-sprint-mur.svg",
+      "bilAlt": "En tjock svart linje."
+    },
+    {
+      "id": "kartan-gron-010",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar den lila triangeln?",
+      "alternativ": [
+        "Starten",
+        "En vätskekontroll",
+        "En grillplats",
+        "Målet"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Triangeln visar var banan börjar.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/start.svg",
+      "bilAlt": "En violett triangel.",
+      "support": "Tänk på var du är innan du börjar leta efter första kontrollen."
+    },
+    {
+      "id": "kartan-gron-011",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar de två lila ringarna?",
+      "alternativ": [
+        "Målet",
+        "Starten",
+        "En vanlig kontroll",
+        "En vändplats"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Dubbelringen visar målet.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/mal.svg",
+      "bilAlt": "Två koncentriska violetta ringar.",
+      "support": "Tänk på vad som händer efter sista kontrollen."
+    },
+    {
+      "id": "kartan-gron-012",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad finns mitt i kontrollringen?",
+      "alternativ": [
+        "En bäck",
+        "En stig",
+        "Ett träd",
+        "En sten"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Kontrollen sitter vid stenen som visas av den svarta pricken.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/kontrollring.svg",
+      "bilAlt": "En violett ring runt en svart punkt, med siffran 4 intill.",
+      "support": "Titta precis i mitten av ringen, inte vid kanten."
+    },
+    {
+      "id": "kartan-gron-013",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar den ljusbruna ytan på sprintkartan?",
+      "alternativ": [
+        "En sjö",
+        "En snödriva",
+        "Tät skog",
+        "En hård yta, till exempel asfalt"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Ljusbrunt används för hårdgjorda ytor, som gator och torg.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "support": "Tänk på var du kan springa med vanliga gympaskor i stan.",
+      "bild": "./bilder/orange-sprint-hardgjord.svg",
+      "bilAlt": "En ljusbrun yta med kant."
+    },
+    {
+      "id": "kartan-gron-014",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar den gröna linjen på den här skidorienteringskartan?",
+      "alternativ": [
+        "En husvägg",
+        "En mållinje",
+        "En bäck",
+        "Ett skidspår"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Gröna linjer visar skidspår på skidorienteringskartor.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isskiom/",
+      "support": "Tänk på var du kan åka med skidorna.",
+      "bild": "./bilder/v4-ski-green.svg",
+      "bilAlt": "En grön böjd linje på vit bakgrund."
+    },
+    {
+      "id": "kartan-gron-015",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar det blå området?",
+      "alternativ": [
+        "En äng",
+        "En parkeringsplats",
+        "En sjö",
+        "En tät skog"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Blå ytor visar vatten, här en sjö.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/sjo.svg",
+      "bilAlt": "En blå yta med svart kant.",
+      "support": "Tänk på något som du kan bada i."
+    },
+    {
+      "id": "kartan-gron-016",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Var kan du ta dig igenom muren på bilden?",
+      "alternativ": [
+        "Mitt genom muren",
+        "Över muren",
+        "I öppningen",
+        "Var som helst"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Du får använda öppningen i den förbjudna muren.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "support": "Leta efter ett avbrott i den svarta linjen.",
+      "bild": "./bilder/orange-sprint-oppning.svg",
+      "bilAlt": "En mur med en öppning."
+    },
+    {
+      "id": "kartan-gron-017",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad visar de täta svarta linjerna på sprintkartan?",
+      "alternativ": [
+        "En bäck",
+        "En häck",
+        "En fotbollsplan",
+        "En trappa"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Trappsteg ritas som parallella linjer.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "support": "Tänk på hur det ser ut när du går upp till en entré.",
+      "bild": "./bilder/orange-sprint-trappa.svg",
+      "bilAlt": "Parallella svarta linjer."
+    },
+    {
+      "id": "kartan-gron-018",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad betyder den ljusgrå delen vid huset?",
+      "alternativ": [
+        "En damm",
+        "En parkerad bil",
+        "En kulle",
+        "Ett tak som man kan springa under"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Ett skärmtak kan ge en passage under taket.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "support": "Tänk på ett tak över en busshållplats.",
+      "bild": "./bilder/orange-sprint-tak.svg",
+      "bilAlt": "En ljusgrå yta intill en mörkgrå yta."
+    },
+    {
+      "id": "kartan-gron-019",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Var lutar marken mest?",
+      "alternativ": [
+        "Lika mycket på båda platserna",
+        "Det beror på linjernas färg",
+        "Vid A",
+        "Vid B"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Ju tätare höjdkurvorna ligger, desto brantare är marken.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/branthet.svg",
+      "bilAlt": "Bruna linjer ligger tätt vid A och glest vid B.",
+      "support": "Titta på var de bruna linjerna ligger närmast varandra."
+    },
+    {
+      "id": "kartan-gron-020",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Var brukar det vara lättast att springa?",
+      "alternativ": [
+        "C",
+        "B",
+        "Lika lätt överallt",
+        "A"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Ljusare grönt visar normalt att det är lättare att ta sig fram.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/vegetation.svg",
+      "bilAlt": "Tre gröna ytor: A ljus, B mellan och C mörk.",
+      "support": "Tänk på vilken grön färg som brukar visa tätast skog."
+    },
+    {
+      "id": "kartan-gron-021",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad är extra viktigt att se på en karta för cykelorientering (MTBO)?",
+      "alternativ": [
+        "Var det finns glasskiosker",
+        "Var alla små stenar finns",
+        "Vilka vägar och stigar som går bra att cykla på",
+        "Vilka träd som är äldst"
+      ],
+      "rattSvar": 2,
+      "forklaring": "MTBO-kartan hjälper dig välja cykelväg utifrån stigarnas egenskaper.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/ismtbom/",
+      "support": "Tänk på vad som påverkar hur fort du kan cykla."
+    },
+    {
+      "id": "kartan-gron-022",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Hur långt är 1 cm på kartan om skalan är 1:10 000?",
+      "alternativ": [
+        "1 000 meter",
+        "50 meter",
+        "10 meter",
+        "100 meter"
+      ],
+      "rattSvar": 3,
+      "forklaring": "En centimeter på kartan är 100 meter i skogen.",
+      "kalla": "https://www.orientering.se/borja-orientera/orienteringslopning/karta/",
+      "support": "10 000 centimeter i verkligheten. Hur många centimeter går det på en meter?"
+    },
+    {
+      "id": "kartan-gron-023",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Åt vilket håll pekar kartans norrstreck?",
+      "alternativ": [
+        "Mot målet",
+        "Magnetiskt norr (samma håll som kompassen visar)",
+        "Mot solen",
+        "Mot närmaste väg"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Norrstrecken hjälper dig att hålla kartan åt samma håll som verkligheten.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/norr.svg",
+      "bilAlt": "Tre parallella svarta linjer med en pil uppåt på den mittersta.",
+      "support": "Tänk på hur du använder kompassen för att vrida kartan rätt."
+    },
+    {
+      "id": "kartan-gron-024",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad betyder siffrorna bredvid kontrollringarna?",
+      "alternativ": [
+        "Hur många meter det är kvar",
+        "Hur många som springer",
+        "Vilken ordning du ska ta kontrollerna i",
+        "Hur högt kontrollerna ligger"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Siffrorna visar vilken kontroll som kommer först, sedan nästa och så vidare.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "support": "Tänk på vad siffrorna 1, 2 och 3 säger om banan.",
+      "bild": "./bilder/banlinje.svg",
+      "bilAlt": "Två lila ringar med siffrorna 1 och 2, förenade av en rak lila linje."
+    },
+    {
+      "id": "kartan-gron-025",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad är extra viktigt att veta om skidspåren när du väljer väg?",
+      "alternativ": [
+        "Hur många träd som finns",
+        "Hur breda och snabba de är",
+        "Vilket håll solen lyser från",
+        "Vilken färg skidorna har"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Spårens bredd och kvalitet påverkar hur snabbt du kan åka.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isskiom/",
+      "support": "Tänk på skillnaden mellan ett brett och ett smalt skidspår.",
+      "bild": "./bilder/orange-skido-spar.svg",
+      "bilAlt": "Tre gröna linjer med olika utseende."
+    },
+    {
+      "id": "kartan-gron-026",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vilken av stigarna A och B visar den bredare typen på en MTBO-karta?",
+      "alternativ": [
+        "A",
+        "B",
+        "Båda är lika breda"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Tjockare svarta stiglinjer används för bredare vägar och stigar.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/ismtbom/",
+      "support": "Jämför hur tjocka linjerna är.",
+      "bild": "./bilder/v4-mtbo-width.svg",
+      "bilAlt": "A är en tjock svart linje och B en tunn svart linje."
+    },
+    {
+      "id": "kartan-gron-027",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad hjälper de olika svarta strecken på en MTBO-karta dig att förstå?",
+      "alternativ": [
+        "Hur gammal stigen är",
+        "Hur många cyklister som har passerat",
+        "Hur många träd som står bredvid",
+        "Hur lätt eller svårt det är att cykla på stigen"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Streckmönstret ger information om cyklingsbarhet.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/ismtbom/",
+      "support": "En stenig stig går ofta långsammare att cykla på än en slät.",
+      "bild": "./bilder/orange-mtbo-stigar.svg",
+      "bilAlt": "Två svarta linjer med olika streckmönster."
+    },
+    {
+      "id": "kartan-gron-028",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vilken färg har skidspåren oftast på en skidorienteringskarta?",
+      "alternativ": [
+        "Rosa",
+        "Grön",
+        "Blå",
+        "Brun"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Gröna linjer används för att visa skidspår.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isskiom/",
+      "support": "Tänk på att skidorientering har egna karttecken."
+    },
+    {
+      "id": "kartan-gron-029",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Får du gå eller springa genom den olivgröna ytan på kartan?",
+      "alternativ": [
+        "Nej",
+        "Ja om man går",
+        "Ja om ingen ser",
+        "Ja om kontrollen ligger nära"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Olivgrön yta betyder att du inte får gå eller springa där.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/tomt.svg",
+      "bilAlt": "En olivgrön yta med en svart byggnad.",
+      "support": "Tänk på att någon kan bo där eller ha en trädgård där."
+    },
+    {
+      "id": "kartan-gron-030",
+      "kategori": "Kartan",
+      "niva": "Grön",
+      "fraga": "Vad betyder området med lila streck?",
+      "alternativ": [
+        "Där är det fri fart",
+        "Du får inte springa där",
+        "Där finns extra kontroller",
+        "Där är skogen snabbast"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Du får inte gå eller springa i området.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/forbjuden.svg",
+      "bilAlt": "En yta markerad med parallella violetta streck.",
+      "support": "Tänk på om banläggaren kan vilja skydda ett område i skogen."
+    }
+  ]
+}

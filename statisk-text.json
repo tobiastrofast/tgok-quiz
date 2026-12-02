@@ -1,0 +1,32 @@
+{
+  "sidtitel": "TGOK Quiz – orientera dig bland frågorna",
+  "logotypAlt": "Tjällmo-Godegårds OK:s logotyp",
+  "namnForstaDel": "TGOK",
+  "namnAndraDel": "Quiz",
+  "slogan": "",
+  "rubrik": "Orientera dig",
+  "rubrikBetoning": "bland frågorna!",
+  "introduktion": "Testa dina kunskaper om orientering, kartor och natur. Var med, lär dig något nytt och prova igen hur många gånger du vill.",
+  "fordelar": [
+    { "symbol": "◎", "text": "För hela familjen" },
+    { "symbol": "↻", "text": "Försök hur många gånger du vill" }
+  ],
+  "quizEtikett": "VÄLJ QUIZ",
+  "kategoriEtikett": "Kategori",
+  "nivaEtikett": "Nivå",
+  "ingaFragor": "Det finns inga frågor för denna kategori och nivå ännu.",
+  "integritet": "Dina svar rättas i webbläsaren och skickas inte in eller sparas.",
+  "startknapp": "Starta quiz",
+  "sidfotNamn": "TGOK Quiz",
+  "sidfotText": "Ett quiz för nyfikna orienterare",
+  "framstegEtikett": "Framsteg",
+  "fragaFramsteg": "Fråga {nummer} av {antal}",
+  "rattSvar": "Rätt! {forklaring}",
+  "felSvar": "Tyvärr svarade du fel på frågan.",
+  "nastaFraga": "Nästa fråga →",
+  "seResultat": "Se resultat →",
+  "resultatEtikett": "BRA JOBBAT!",
+  "resultatRubrik": "Tack för att du var med!",
+  "resultatSammanfattning": "Du fick {ratt} av {antal} rätt ({procent} %).",
+  "provaIgen": "Prova igen ↻"
+}

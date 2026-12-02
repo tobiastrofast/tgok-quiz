@@ -1,0 +1,488 @@
+{
+  "titel": "Upptäck orientering",
+  "beskrivning": "Välj en kategori och nivå för att börja.",
+  "fragor": [
+    {
+      "id": "kartan-violett-001",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken höjdskillnad motsvarar två intilliggande stödkurvor vid normal femmeters ekvidistans enligt ISOM?",
+      "alternativ": [
+        "20 meter",
+        "50 meter",
+        "10 meter",
+        "25 meter"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Var femte ordinarie kurva är normalt en stödkurva.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/stodkurva.svg",
+      "bilAlt": "Bruna höjdkurvor, en av dem tjockare."
+    },
+    {
+      "id": "kartan-violett-002",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "En tillåten gångväg passerar genom ett område markerat med ISSprOM 520. Hur ska kartan visa detta?",
+      "alternativ": [
+        "Den förbjudna ytan bryts vid gångvägen",
+        "Gångvägen markeras endast med en kontrollring",
+        "Hela ytan förblir olivgrön",
+        "Gångvägen ritas lila"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Den olivgröna ytan avbryts där en tillåten väg passerar.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/520-area-that-shall-not-be-entered-2/",
+      "bild": "./bilder/orange-sprint-oliv.svg",
+      "bilAlt": "Olivgrön yta runt byggnad."
+    },
+    {
+      "id": "kartan-violett-003",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken ekvidistans anger ISOM som standard för skogskartor?",
+      "alternativ": [
+        "1 meter",
+        "2 meter",
+        "10 meter",
+        "5 meter"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Fem meter är standard, 2,5 meter kan användas i flack terräng.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-violett-004",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken grundskala använder ISOM för symbolmåtten på skogsorienteringskartor?",
+      "alternativ": [
+        "1:7 500",
+        "1:10 000",
+        "1:4 000",
+        "1:15 000"
+      ],
+      "rattSvar": 3,
+      "forklaring": "ISOM definierar grundmåtten för 1:15 000.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-violett-005",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Hur förändras normalt symbolernas linjära mått vid förstoring från 1:15 000 till 1:10 000 enligt ISOM?",
+      "alternativ": [
+        "De blir 1,5 gånger större",
+        "De blir två tredjedelar så stora",
+        "De är oförändrade",
+        "De blir två gånger större"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Kartbild och symbolmått förstoras proportionellt.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-violett-006",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken svart färgandel används för ytfyllnaden i ISSprOM 522, skärmtak?",
+      "alternativ": [
+        "100 procent",
+        "50 procent",
+        "60 procent",
+        "20 procent"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Skärmtak har 20 procent svart ytfyllnad och svart kontur.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/522-canopy-2/",
+      "bild": "./bilder/orange-sprint-tak.svg",
+      "bilAlt": "Ljusgrå yta intill byggnad."
+    },
+    {
+      "id": "kartan-violett-007",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad är funktionen hos de vita ränderna i ISSprOM 512.3?",
+      "alternativ": [
+        "Att markera ett tillfälligt förbjudet område",
+        "Att visa en yta med nedsatt löpbarhet",
+        "Att visa en gångväg med trappsteg",
+        "Att visa en yta som även är löpbar på en lägre nivå"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Ränderna visar att ett lägre plan också kan vara löpbart.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/512-3-area-passable-at-two-levels/",
+      "bild": "./bilder/v4-sprint-two-level.svg",
+      "bilAlt": "Vit snedstreckning över en yta."
+    },
+    {
+      "id": "kartan-violett-008",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken är den typiska relativa löphastigheten för ISOM 406, vegetation med nedsatt löpbarhet?",
+      "alternativ": [
+        "20–60 procent",
+        "60–80 procent",
+        "80–100 procent",
+        "Under 20 procent"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Tecknet 406 avser vegetation som sänker löphastigheten till ungefär 60–80 procent.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/406-vegetation-slow-running/",
+      "bild": "./bilder/isom-406.svg",
+      "bilAlt": "En enfärgad grön yta."
+    },
+    {
+      "id": "kartan-violett-009",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken relativ löphastighet avses ungefär med ISOM 408?",
+      "alternativ": [
+        "20–60 procent",
+        "60–80 procent",
+        "Över 100 procent",
+        "80–100 procent"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Tecknet beskriver tät vegetation med kraftigt nedsatt löpbarhet.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/408-vegetation-walk/",
+      "bild": "./bilder/isom-408.svg",
+      "bilAlt": "En enfärgad grön yta."
+    },
+    {
+      "id": "kartan-violett-010",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken relativ löphastighet avses med ISOM 410?",
+      "alternativ": [
+        "60–80 procent",
+        "Under cirka 20 procent",
+        "20–60 procent",
+        "80–100 procent"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Tecknet beskriver vegetation som är mycket svår att ta sig genom.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/410-vegetation-fight/",
+      "bild": "./bilder/isom-410.svg",
+      "bilAlt": "En enfärgad grön yta."
+    },
+    {
+      "id": "kartan-violett-011",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad skiljer ISOM 407 från ISOM 406 trots att båda visar ungefär samma nedsättning i löpbarhet?",
+      "alternativ": [
+        "407 är förbjuden mark, 406 tillåten mark",
+        "407 beskriver öppen mark utan hinder",
+        "407 beskriver god sikt, 406 nedsatt sikt",
+        "407 visar vatten, 406 vegetation"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Gröna linjer används för hindrande vegetation där sikten är god.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/isom-406-407.svg",
+      "bilAlt": "Två tecken: 406 är en ljusgrön yta, 407 gröna lodräta streck."
+    },
+    {
+      "id": "kartan-violett-012",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad skiljer ISOM 409 från 407?",
+      "alternativ": [
+        "409 visar större nedsättning av löpbarheten",
+        "409 visar endast ungskog",
+        "409 visar sämre sikt men identisk löpbarhet",
+        "409 visar förbjuden vegetation"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Båda visar god sikt, men 409 avser mer hindrande markvegetation.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/isom-407-409.svg",
+      "bilAlt": "Två raster med olika täthet, märkta 407 och 409."
+    },
+    {
+      "id": "kartan-violett-013",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken storlek bör en tydlig sten normalt ha för att ritas med ISOM 204?",
+      "alternativ": [
+        "En stenhäll som kan ritas i sin verkliga form",
+        "En grupp stenar som inte kan ritas var för sig",
+        "Varje sten som är större än 10 cm",
+        "En tydlig sten som bör vara högre än 1 meter"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Normen anger en tydlig sten som bör vara över en meter hög.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/204-boulder/",
+      "bild": "./bilder/sten.svg",
+      "bilAlt": "Svart fylld cirkel."
+    },
+    {
+      "id": "kartan-violett-014",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken information om en mur är avgörande för om den får passeras i sprint?",
+      "alternativ": [
+        "Om den är redovisad som förbjuden att passera",
+        "Om dess verkliga höjd är mindre än en meter",
+        "Om den är synlig från kontrollen",
+        "Om den är byggd av trä eller sten"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Den normativa klassificeringen på sprintkartan avgör, inte den enskilda löparens förmåga.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "bild": "./bilder/orange-sprint-mur.svg",
+      "bilAlt": "En tjock svart linje."
+    },
+    {
+      "id": "kartan-violett-015",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "En sträcka är 12 mm på en sprintkarta i skala 1:4 000. Hur långt motsvarar det i plan?",
+      "alternativ": [
+        "480 meter",
+        "48 meter",
+        "120 meter",
+        "30 meter"
+      ],
+      "rattSvar": 1,
+      "forklaring": "12 mm multiplicerat med 4 000 är 48 meter.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/"
+    },
+    {
+      "id": "kartan-violett-016",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Varför ska mycket små eller svårpasserade öppna delar av byggnader inte redovisas som skärmtak enligt ISSprOM?",
+      "alternativ": [
+        "För att tak alltid är förbjudna att passera",
+        "För att grå färg är reserverad för asfalt",
+        "För att endast helt fristående tak får redovisas",
+        "För att inte skapa missvisande vägvalsmöjligheter"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Små delar som inte enkelt kan passeras ska inte redovisas som löpbara skärmtak och ska stängas under tävlingen.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/522-canopy-2/"
+    },
+    {
+      "id": "kartan-violett-017",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad är en viktig skillnad mellan ISOM 308 och 310?",
+      "alternativ": [
+        "308 får aldrig kombineras med vegetationstecken",
+        "310 är alltid förbjuden att passera",
+        "308 är alltid helt vattenfylld",
+        "310 beskriver otydlig eller gradvis övergång till fast mark"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Båda kan visa passerbar sankmark, men 310 har en mer diffus avgränsning.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/isom-308-310.svg",
+      "bilAlt": "Blå heldragna respektive streckade horisontella raster."
+    },
+    {
+      "id": "kartan-violett-018",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "På en MTBO-karta: vad skiljer i första hand linjetjocklek från streckmönster för svarta stigsymboler?",
+      "alternativ": [
+        "Tjockleken anger cyklingsbarhet, strecken breddklass",
+        "Streckmönstret anger stigning",
+        "Tjockleken anger breddklass, streckmönstret cyklingsbarhet",
+        "Båda anger enbart bredd"
+      ],
+      "rattSvar": 2,
+      "forklaring": "MTBO skiljer på stigbredd och cyklingsbarhet i symbolsystemet.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/ismtbom/",
+      "bild": "./bilder/v4-mtbo-width.svg",
+      "bilAlt": "Två heldragna svarta linjer med olika tjocklek."
+    },
+    {
+      "id": "kartan-violett-019",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilket syfte har ISMTBOM 824 när terrängcykling utanför stigar i övrigt är förbjuden?",
+      "alternativ": [
+        "Att visa ett område för cykelservice",
+        "Att markera privat mark",
+        "Att visa mark där cykeln måste bäras",
+        "Att visa öppen mark där cykling är tillåten"
+      ],
+      "rattSvar": 3,
+      "forklaring": "824 anger en avgränsad öppen yta där cykling är tillåten.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/824-open-land-permitted-to-ride/"
+    },
+    {
+      "id": "kartan-violett-020",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken färg används för ISMTBOM 830, ett mycket långsamt men tillåtet stråk utan tydlig cyklingsbar stig?",
+      "alternativ": [
+        "Orange",
+        "Svart",
+        "Grön",
+        "Violett"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Orange används för särskilda stråk genom terrängen där cykling är tillåten.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/830-narrow-ride-or-linear-trace-through-the-terrain-permitted-to-ride-very-slow-riding/"
+    },
+    {
+      "id": "kartan-violett-021",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Varför ska vanliga vägar och preparerade skidspår kunna skiljas åt på en skidorienteringskarta?",
+      "alternativ": [
+        "En väg är inte automatiskt ett preparerat åkbart spår",
+        "Vägar har alltid större stigning",
+        "Skidspår saknar höjdskillnader",
+        "Alla vägar är förbjudna att passera"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Kartans spårsymboler ger information som inte följer enbart av att en väg finns.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isskiom/"
+    },
+    {
+      "id": "kartan-violett-022",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad karakteriserar ISSkiOM 804.1?",
+      "alternativ": [
+        "Ett grovt, långsamt spår omkring 0,8–1,0 m brett",
+        "Ett förbjudet spår",
+        "En snöfri bilväg",
+        "Ett brett maskinpreparerat skatespår"
+      ],
+      "rattSvar": 0,
+      "forklaring": "804.1 avser ett långsamt smalt spår med exempelvis lite snö eller ris.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/804-track-slow-0-8-1-0-m/"
+    },
+    {
+      "id": "kartan-violett-023",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken typ av terräng avses med ISSkiOM 808?",
+      "alternativ": [
+        "En tät skog med smala skoterspår",
+        "En tillfällig frizon för vilt",
+        "En snöfri parkeringsyta",
+        "En bred, hård och åkbar preparerad yta, exempelvis en slalombacke"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Symbolen används för preparerade åkbara områden, inte bara linjära spår.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/808-prepared-area/"
+    },
+    {
+      "id": "kartan-violett-024",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilken är huvudprincipen för höjdnoggrannhet i ISOM?",
+      "alternativ": [
+        "Absolut höjd är alltid viktigare än terrängformen",
+        "Alla kurvor måste ligga exakt på uppmätt höjd även om kartan blir oläslig",
+        "Höjdskillnader behöver inte bevaras",
+        "Relativa höjdskillnader mellan närliggande föremål är viktigare än absolut höjd"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Kartans syfte är att återge den relativa terrängformen läsbart.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-violett-025",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilket påstående om en hjälpkurva är korrekt?",
+      "alternativ": [
+        "Den används när ordinarie kurvor inte återger formen tillräckligt",
+        "Den ska alltid ligga exakt mitt emellan ordinarie kurvor i höjdled",
+        "Den visar alltid en konstgjord terrass",
+        "Den ersätter var femte ordinarie kurva"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Hjälpkurvor kompletterar kurvbilden och har inte ett fast höjdläge.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/hjalpkurva.svg",
+      "bilAlt": "En brun streckad kurva mellan två heldragna bruna kurvor."
+    },
+    {
+      "id": "kartan-violett-026",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Varför har den gröna ringsymbolen för stort träd en vit mask enligt ISOM?",
+      "alternativ": [
+        "För att visa att trädet står exakt i magnetiskt norr",
+        "För att synas tydligt även mot gula och gröna ytor",
+        "För att visa att trädet har vit bark",
+        "För att markera att marken runt trädet är förbjuden"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Den vita bakgrunden förbättrar symbolens läsbarhet.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/trad.svg",
+      "bilAlt": "En grön ring med vit mitt."
+    },
+    {
+      "id": "kartan-violett-027",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad gäller enligt ISOM 711 för en väg markerad som förbjuden färdväg?",
+      "alternativ": [
+        "Den får följas i högst 20 meter",
+        "Den får korsas direkt men inte följas",
+        "Den får följas om man går",
+        "Den får följas men aldrig korsas"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Tecknet förbjuder löpning längs vägen men tillåter direkt korsning, om inget annat förbud gäller.",
+      "kalla": "https://omapwiki.orienteering.sport/symbols/711-out-of-bounds-route/",
+      "bild": "./bilder/isom-711.svg",
+      "bilAlt": "En svart linje överlagd med lila kryss."
+    },
+    {
+      "id": "kartan-violett-028",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vilket syfte har kartnormens minsta grafiska mått?",
+      "alternativ": [
+        "Att säkerställa att symboler kan uppfattas i tävlingsfart",
+        "Att alla terrängföremål ska ritas i exakt verklig storlek",
+        "Att minska kartans geografiska område",
+        "Att göra alla karttecken lika stora"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Minimimått gör kartan läsbar även under löpning.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-violett-029",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad händer med markavståndet mellan två punkter om samma karta förstoras från 1:15 000 till 1:10 000?",
+      "alternativ": [
+        "Det minskar med en tredjedel",
+        "Det ökar med 50 procent",
+        "Det fördubblas",
+        "Det är oförändrat"
+      ],
+      "rattSvar": 3,
+      "forklaring": "En förstoring ändrar kartans mått men inte verkligheten.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-violett-030",
+      "kategori": "Kartan",
+      "niva": "Violett",
+      "fraga": "Vad är den grundläggande skillnaden mellan ISOM och ISSprOM?",
+      "alternativ": [
+        "De är kartnormer för skogsorientering respektive sprintorientering",
+        "De beskriver kontrollbeskrivningar respektive karttecken",
+        "De gäller enbart nattorientering respektive stafett",
+        "De är samma norm men på olika språk"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Sprintnormen är särskilt anpassad till sprintterräng och dess kartläsning.",
+      "kalla": "https://www.orientering.se/forening/kartfragor/kartframstallning/kartnormer/"
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "titel": "Upptäck orientering",
+  "beskrivning": "Välj en kategori och nivå för att börja.",
+  "fragor": [
+    {
+      "id": "kartan-orange-001",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Du vill undvika en brant sluttning. Vilket område på kartan passar bäst?",
+      "alternativ": [
+        "A",
+        "Båda lutar lika mycket",
+        "Det går inte att avgöra av kurvorna",
+        "B"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Vid B är höjdkurvorna glesare, vilket betyder mindre lutning.",
+      "support": "Jämför avståndet mellan de bruna linjerna.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/orange-lutning.svg",
+      "bilAlt": "Två områden A och B med olika täthet mellan höjdkurvorna."
+    },
+    {
+      "id": "kartan-orange-002",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Kurvorna visar en kulle. Vilken punkt ligger högst?",
+      "alternativ": [
+        "B",
+        "Alla ligger lika högt",
+        "A",
+        "C"
+      ],
+      "rattSvar": 2,
+      "forklaring": "A ligger innanför den innersta höjdkurvan på kullen.",
+      "support": "Föreställ dig kullen uppifrån. Var finns toppen?",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/orange-hojd.svg",
+      "bilAlt": "Slutna höjdkurvor med punkterna A i mitten, B längre ut och C nära ytterkanten."
+    },
+    {
+      "id": "kartan-orange-003",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Du passerar tre höjdintervall uppför. Ekvidistansen är 5 meter. Hur mycket stiger du?",
+      "alternativ": [
+        "5 meter",
+        "10 meter",
+        "20 meter",
+        "15 meter"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Tre höjdintervall gånger fem meter är 15 meter.",
+      "support": "Räkna höjdskillnaden för varje intervall.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-orange-004",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vad är den viktigaste skillnaden mellan en heldragen höjdkurva och en streckad hjälpkurva?",
+      "alternativ": [
+        "Hjälpkurvan visar en terrängform som de vanliga kurvorna inte räcker till för att visa",
+        "Hjälpkurvan visar alltid exakt halva ekvidistansen",
+        "Hjälpkurvan visar bara konstgjorda höjder",
+        "Hjälpkurvan visar en stig i en sluttning"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Hjälpkurvor kompletterar kurvbilden och behöver inte ligga exakt mitt emellan ordinarie kurvor.",
+      "support": "Tänk på varför kartläggaren kan behöva visa en extra liten terrängform.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/hjalpkurva.svg",
+      "bilAlt": "En streckad brun kurva bland heldragna bruna kurvor."
+    },
+    {
+      "id": "kartan-orange-005",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Du ser gröna streck på en vit skogsyta. Vad kan du behöva vara beredd på?",
+      "alternativ": [
+        "Tät skog där sikten alltid är mycket dålig",
+        "Ris eller låg vegetation som bromsar löpningen",
+        "En bred grusväg",
+        "Djupare vatten"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Gröna rasterstreck visar vegetation som gör det svårare att springa men där sikten är god.",
+      "support": "Tänk på vad som kan hindra benen utan att skymma ögonen.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/ris.svg",
+      "bilAlt": "Parallella gröna streck på vit bakgrund."
+    },
+    {
+      "id": "kartan-orange-006",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Du ska springa genom ett mörkgrönt område på en vanlig skogskarta. Vad bör du främst ta hänsyn till?",
+      "alternativ": [
+        "Att området alltid är förbjudet att beträda",
+        "Att vegetationen kan göra det mycket långsamt att ta sig fram",
+        "Att höjdskillnaden alltid är stor",
+        "Att marken alltid är sank"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Mörkare gröna vegetationsytor visar i regel sämre löpbarhet. På sprintkartor finns dessutom särskilda förbjudna vegetationstecken.",
+      "support": "Jämför hur lätt det är att springa i vit respektive tät grön skog.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-orange-007",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Varför kan en gul yta med vita inslag vara snabbare än ett grönt skogsparti?",
+      "alternativ": [
+        "Den kan vara öppen eller halvöppen med mindre hindrande vegetation",
+        "Den ligger alltid lägre",
+        "Den har alltid en stig",
+        "Den har alltid fastare mark"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Öppna områden kan vara lättare att springa över, men underlag och vegetation påverkar också.",
+      "support": "Tänk på hur mycket växtlighet som finns i vägen.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-orange-008",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vilken information hjälper dig bäst att avgöra om en väg går uppför en lång backe?",
+      "alternativ": [
+        "Antalet kontrollringar i närheten",
+        "Vägens svarta färg",
+        "Färgen på närmaste byggnad",
+        "Höjdkurvorna som vägen korsar"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Höjdkurvorna visar terrängens höjdskillnader; kartbilden runt vägen hjälper dig tolka om den stiger eller sjunker.",
+      "support": "Vilka linjer visar höjden och inte själva vägen?",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/"
+    },
+    {
+      "id": "kartan-orange-009",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "På en karta i skala 1:10 000 är en sträcka 4 cm. Hur långt är det fågelvägen?",
+      "alternativ": [
+        "400 meter",
+        "250 meter",
+        "4 kilometer",
+        "40 meter"
+      ],
+      "rattSvar": 0,
+      "forklaring": "En centimeter motsvarar 100 meter. Fyra centimeter är 400 meter.",
+      "support": "Börja med att räkna ut vad en centimeter motsvarar.",
+      "kalla": "https://www.orientering.se/utova-och-folj/tavla/discipliner-klasser/discipliner/discipliner-i-ol/kartskalor/"
+    },
+    {
+      "id": "kartan-orange-010",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "På en sprintkarta i skala 1:4 000 är avståndet 5 cm. Hur långt är det i verkligheten?",
+      "alternativ": [
+        "500 meter",
+        "200 meter",
+        "50 meter",
+        "400 meter"
+      ],
+      "rattSvar": 1,
+      "forklaring": "En centimeter motsvarar 40 meter. Fem gånger 40 är 200.",
+      "support": "Skalan betyder att en centimeter motsvarar 4 000 centimeter i verkligheten.",
+      "kalla": "https://www.orientering.se/utova-och-folj/tavla/discipliner-klasser/discipliner/discipliner-i-ol/kartskalor/"
+    },
+    {
+      "id": "kartan-orange-011",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Samma sträcka är ritad på en karta i 1:7 500 och en i 1:15 000. På vilken karta blir sträckan längst på papperet?",
+      "alternativ": [
+        "Lika lång på båda",
+        "1:15 000",
+        "1:7 500",
+        "Det beror på ekvidistansen"
+      ],
+      "rattSvar": 2,
+      "forklaring": "1:7 500 är en större skala, så sträckan blir dubbelt så lång på papperet.",
+      "support": "Vilken karta visar ett mindre område på ett lika stort papper?",
+      "kalla": "https://www.orientering.se/utova-och-folj/tavla/discipliner-klasser/discipliner/discipliner-i-ol/kartskalor/"
+    },
+    {
+      "id": "kartan-orange-012",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vilket vägval undviker det gröna området mellan kontrollerna?",
+      "alternativ": [
+        "B, rakt genom området",
+        "Inget av vägvalen",
+        "Båda undviker området",
+        "A, runt på stigen"
+      ],
+      "rattSvar": 3,
+      "forklaring": "A går runt vegetationen. Det kan löna sig om den är svår att ta sig igenom.",
+      "support": "Följ varje vägval på bilden från kontroll till kontroll.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/isom/",
+      "bild": "./bilder/orange-skogsvagval.svg",
+      "bilAlt": "Två kontroller, ett grönt område mellan dem och en stig runt området märkt A. Rak linje B genom området."
+    },
+    {
+      "id": "kartan-orange-013",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "På sprintkartan ser du en tjock svart murmarkering. Muren är låg i verkligheten. Får du hoppa över den?",
+      "alternativ": [
+        "Ja, om den är lägre än knäet",
+        "Ja, om andra löpare gör det",
+        "Nej, om den är markerad som förbjuden att passera",
+        "Ja, om du inte rör muren med händerna"
+      ],
+      "rattSvar": 2,
+      "forklaring": "Sprintkartans förbjudna murtecken får inte passeras även om muren är låg.",
+      "support": "Det är karttecknet, inte din förmåga att hoppa, som avgör.",
+      "kalla": "https://www.orientering.se/utbildning/utbildningsarkiv/sprintregler-och-karttecken/",
+      "bild": "./bilder/orange-sprint-mur.svg",
+      "bilAlt": "En tjock svart linje på en ljusbrun yta."
+    },
+    {
+      "id": "kartan-orange-014",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vad betyder den olivgröna ytan runt huset på sprintkartan?",
+      "alternativ": [
+        "Ett område med långsam löpbarhet",
+        "En gräsmatta där du alltid får springa",
+        "Ett område med många höjdkurvor",
+        "Ett område du inte får springa in i"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Olivgrönt används för områden som inte får beträdas, till exempel privata tomter eller planteringar.",
+      "support": "Tänk på varför en trädgård kan behöva skyddas under en tävling.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "bild": "./bilder/orange-sprint-oliv.svg",
+      "bilAlt": "Olivgrön yta med en mörkgrå byggnad."
+    },
+    {
+      "id": "kartan-orange-015",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vad visar den mörkgrå ytan med svart kant på en sprintkarta?",
+      "alternativ": [
+        "En asfalterad parkering",
+        "En tät häck",
+        "Ett skärmtak",
+        "En byggnad"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Byggnader visas med mörkgrå fyllning och svart kant. Du får inte springa genom byggnaden.",
+      "support": "Tänk på vad som brukar ha väggar och tak.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "bild": "./bilder/orange-sprint-byggnad.svg",
+      "bilAlt": "Mörkgrå rektangel med svart kontur."
+    },
+    {
+      "id": "kartan-orange-016",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Den ljusgrå ytan intill huset visar ett skärmtak. Vad innebär det för ett vägval?",
+      "alternativ": [
+        "Du måste ta dig upp på taket",
+        "Du måste alltid springa runt hela ytan",
+        "Det är ett område med djupt vatten",
+        "Det kan gå att springa under taket"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Ett skärmtak kan ha en öppen passage under sig. Kontrollera även väggar och andra hinder på kartan.",
+      "support": "Föreställ dig ett tak över en busshållplats.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "bild": "./bilder/orange-sprint-tak.svg",
+      "bilAlt": "Mörkgrå byggnad intill ljusgrå yta med små svarta stöd."
+    },
+    {
+      "id": "kartan-orange-017",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Ett staket är markerat som förbjudet att passera på sprintkartan. Det finns ingen öppning på kartan där du står. Vad gör du?",
+      "alternativ": [
+        "Väljer en väg runt staketet eller genom en tillåten öppning",
+        "Klättrar om staketet är lågt",
+        "Följer en löpare som redan passerat",
+        "Kryper under staketet"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Förbudet gäller oavsett om du kan ta dig över eller under staketet.",
+      "support": "Leta efter en passage där kartan inte visar ett förbjudet hinder.",
+      "kalla": "https://www.orientering.se/utbildning/utbildningsarkiv/sprintregler-och-karttecken/",
+      "bild": "./bilder/orange-sprint-staket.svg",
+      "bilAlt": "Schematisk svart staketlinje med korta tvärstreck."
+    },
+    {
+      "id": "kartan-orange-018",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Den tjocka svarta linjen visar en mur du inte får passera. Var finns en möjlig passage?",
+      "alternativ": [
+        "B",
+        "C",
+        "Ingenstans",
+        "A"
+      ],
+      "rattSvar": 3,
+      "forklaring": "A är en öppning mellan murens två delar.",
+      "support": "Leta efter var den svarta linjen faktiskt tar slut.",
+      "kalla": "https://www.orientering.se/utbildning/utbildningsarkiv/sprintregler-och-karttecken/",
+      "bild": "./bilder/orange-sprint-oppning.svg",
+      "bilAlt": "En svart mur med en öppning vid A. B och C ligger på murens linje."
+    },
+    {
+      "id": "kartan-orange-019",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vad visar den här gruppen av parallella svarta linjer på sprintkartan?",
+      "alternativ": [
+        "Ett staket med flera öppningar",
+        "En järnväg",
+        "En rad med buskar",
+        "En trappa"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Trappsteg ritas förenklat som parallella linjer. De kan påverka både fart och vägval.",
+      "support": "Tänk på något där du tar dig upp eller ner steg för steg.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "bild": "./bilder/orange-sprint-trappa.svg",
+      "bilAlt": "En rektangulär yta med täta tvärgående svarta linjer."
+    },
+    {
+      "id": "kartan-orange-020",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vad kan en ljusbrun yta med svart kant på sprintkartan visa?",
+      "alternativ": [
+        "En hårdgjord yta, exempelvis ett asfalterat torg",
+        "Ett område med högt gräs",
+        "En sjö",
+        "En byggnad"
+      ],
+      "rattSvar": 0,
+      "forklaring": "Hårdgjorda ytor kan bestå av asfalt, stenplattor, betong eller hårt grus.",
+      "support": "Tänk på ytor i en stad där du kan springa utan att kliva i gräs.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/",
+      "bild": "./bilder/orange-sprint-hardgjord.svg",
+      "bilAlt": "En ljusbrun rektangulär yta med svart kant."
+    },
+    {
+      "id": "kartan-orange-021",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Den olivgröna ytan är förbjuden. Vilket av de ritade vägvalen kan du välja?",
+      "alternativ": [
+        "Båda",
+        "B",
+        "Inget",
+        "A"
+      ],
+      "rattSvar": 3,
+      "forklaring": "A går runt det förbjudna området. B går rakt igenom.",
+      "support": "Kontrollera hela vägen, inte bara hur nära den ligger den raka linjen.",
+      "kalla": "https://www.orientering.se/utbildning/utbildningsarkiv/sprintregler-och-karttecken/",
+      "bild": "./bilder/orange-sprint-vagval.svg",
+      "bilAlt": "Två kontroller med en olivgrön yta mellan dem. A går runt ytan och B genom den."
+    },
+    {
+      "id": "kartan-orange-022",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Varför behöver du vara extra uppmärksam på broar och tunnlar vid sprintorientering?",
+      "alternativ": [
+        "För att alla broar är förbjudna",
+        "För att kartan saknar höjdkurvor vid broar",
+        "För att vägar kan ligga på olika höjdnivåer och inte alltid mötas",
+        "För att kontroller aldrig finns nära tunnlar"
+      ],
+      "rattSvar": 2,
+      "forklaring": "En väg kan gå under eller över en annan utan att det finns en möjlighet att byta mellan dem.",
+      "support": "Tänk på en gångtunnel under en bilväg.",
+      "kalla": "https://omapwiki.orienteering.sport/specifications/issprom/"
+    },
+    {
+      "id": "kartan-orange-023",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "De här två stigarna på en MTBO-karta är lika breda. Vilken visar normalt bättre cyklingsbarhet?",
+      "alternativ": [
+        "Båda visar samma cyklingsbarhet",
+        "A",
+        "B",
+        "Ingen av dem går att cykla på"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Längre streck anger generellt bättre cyklingsbarhet när stigbredden är densamma.",
+      "support": "Jämför längden på de svarta strecken.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/mountainbike-orientering/kartan/",
+      "bild": "./bilder/orange-mtbo-stigar.svg",
+      "bilAlt": "Två lika tjocka svarta streckade linjer. A har långa streck och B korta."
+    },
+    {
+      "id": "kartan-orange-024",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vad visar tjockleken på en stiglinje på en MTBO-karta framför allt?",
+      "alternativ": [
+        "Hur långt det är till nästa kontroll",
+        "Hur brant stigen är",
+        "Hur många cyklister som har passerat",
+        "Stigens bredd"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Stigens bredd och cyklingsbarhet visas med olika egenskaper hos linjen.",
+      "support": "Tänk på skillnaden mellan en bred väg och en smal skogsstig.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/mountainbike-orientering/kartan/"
+    },
+    {
+      "id": "kartan-orange-025",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Varför finns ofta färre små stenar och gropar med på en MTBO-karta än på en vanlig orienteringskarta?",
+      "alternativ": [
+        "För att cyklister alltid kör på asfalt",
+        "För att stig- och vägnätet är viktigare när du cyklar",
+        "För att MTBO-kartor saknar svarta symboler",
+        "För att stenarna tas bort före tävlingen"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Kartan förenklas för att lyfta fram information som hjälper cyklisten välja och följa vägar.",
+      "support": "Vilka detaljer behöver du kunna läsa snabbt när du sitter på en cykel?",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/mountainbike-orientering/kartan/"
+    },
+    {
+      "id": "kartan-orange-026",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Väg A är 600 meter på en snabb stig. Väg B är 400 meter på en mycket långsam stig. Vad behöver du veta för att avgöra vilket vägval som är snabbast?",
+      "alternativ": [
+        "Bara vilket vägval som är kortast",
+        "Ungefär vilken fart du kan hålla på båda stigarna",
+        "Vilken färg kontrollringen har",
+        "Bara vilken stig som har flest kurvor"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Restiden beror på både avstånd och fart. En längre väg kan vara snabbare.",
+      "support": "Tänk på hur mycket fortare du kan cykla på en jämn stig än på en stenig stig.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/mountainbike-orientering/kartan/"
+    },
+    {
+      "id": "kartan-orange-027",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vilken färg används för att markera åkbara skidspår på en skidorienteringskarta?",
+      "alternativ": [
+        "Svart",
+        "Blå",
+        "Violett",
+        "Grön"
+      ],
+      "rattSvar": 3,
+      "forklaring": "Gröna linjer visar skidspåren och deras egenskaper.",
+      "support": "Färgen som visar vegetation på skogskartan har en annan viktig uppgift här.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/skid-orientering/karta/"
+    },
+    {
+      "id": "kartan-orange-028",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vilket av spåren i bilden visar ett brett spår för skateåkning enligt den vanliga grundmodellen?",
+      "alternativ": [
+        "C",
+        "B",
+        "A",
+        "Alla tre är lika breda"
+      ],
+      "rattSvar": 2,
+      "forklaring": "En heldragen grön linje visar ett brett skidspår där det går att skejta.",
+      "support": "Leta efter den linje som är mest sammanhängande.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/skid-orientering/karta/",
+      "bild": "./bilder/orange-skido-spar.svg",
+      "bilAlt": "Tre gröna spår: A heldraget, B streckat och C prickat."
+    },
+    {
+      "id": "kartan-orange-029",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Vilket spår i bilden visar normalt det smalaste och långsammaste skidspåret?",
+      "alternativ": [
+        "A",
+        "C",
+        "Alla tre är lika snabba",
+        "B"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Prickad grön linje visar enligt grundmodellen ett mycket smalt och långsamt spår.",
+      "support": "Jämför hur linjerna blir mer uppdelade från A till C.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/skid-orientering/karta/",
+      "bild": "./bilder/orange-skido-spar.svg",
+      "bilAlt": "Tre gröna spår: A heldraget, B streckat och C prickat."
+    },
+    {
+      "id": "kartan-orange-030",
+      "kategori": "Kartan",
+      "niva": "Orange",
+      "fraga": "Du är bra på skate men sämre på stakning. Vilken information på en skidorienteringskarta är extra viktig för ditt vägval?",
+      "alternativ": [
+        "Var det finns flest små stenar",
+        "Vilka spår som är breda nog för skate",
+        "Vilka kontrollringar som är störst",
+        "Vilka spår som ligger närmast kartans kant"
+      ],
+      "rattSvar": 1,
+      "forklaring": "Spårbredd och kvalitet kan avgöra vilken åkteknik du kan använda och hur snabbt du kommer fram.",
+      "support": "Tänk på hur mycket plats skidorna behöver när du skejtar.",
+      "kalla": "https://www.orientering.se/utova-och-folj/borja-orientera/skid-orientering/karta/"
+    }
+  ]
+}

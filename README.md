@@ -1,43 +1,43 @@
 # TGOK Quiz
 
-En svensk, mobilanpassad statisk quizapp för GitHub Pages. Frågor och startsidetexter ligger i JSON. Rätt eller fel visas direkt; ett felaktigt svar avslöjar inte vilket alternativ som var rätt. Det går att göra flera försök.
+Ett svenskt, mobilanpassat orienteringsquiz för GitHub Pages. Deltagaren väljer kategori och nivå på startsidan, får omedelbar återkoppling och kan prova igen. Frågor och appens texter ligger i JSON.
 
-Se [installationsguiden](SETUP.md) för stegvis konfiguration, testning och avstängning.
+Quizet frågar inte efter e-post och skickar eller sparar inte svar eller resultat. Resultatet beräknas i webbläsaren. Webbhotellet kan däremot behandla tekniska uppgifter som IP-adresser; se [integritetsinformationen](intergrity.html).
 
-**Inte färdig att ta emot personuppgifter:** Insamlingen är avstängd i `config.json`. Föreningen har angett utbildningssyfte, berättigat intresse och ett års lagringstid. Granska och komplettera `intergrity.html`, bedöm den rättsliga grunden och barns deltagande, ordna gallring, konfigurera tjänsterna och verifiera hela flödet innan insamlingen aktiveras. Klubben behöver även bedöma kvarstående risker och acceptera dem.
+## Prova och publicera
 
-## Prova lokalt
+Kör `python3 -m http.server 8000` och öppna `http://localhost:8000/`. Öppna inte HTML-filen direkt eftersom JSON-filerna hämtas via HTTP. Kör testerna med `node --test tests/*.test.js`.
 
-Kör `python3 -m http.server 8000` och öppna `http://localhost:8000/`. I avstängt läge skickas eller sparas varken e-post eller svar, och Cloudflare laddas inte. Testa inte genom att öppna HTML-filen direkt. Kör de automatiska testerna med `node --test tests/*.test.js`.
+Publicera filerna från repositoryts rot med GitHub Pages. Se [SETUP.md](SETUP.md) för publicering och hur den tidigare insamlingslösningen stängs av.
 
 ## Ändra quiz och texter
 
-Redigera `quiz/aktuellt.json`. Använd ett nytt, stabilt quiz-ID för varje nytt quiz och unika fråge-ID:n inom quizet. ID:n får innehålla bokstäverna A–Z, siffror, bindestreck och understreck, högst 100 tecken. `rattSvar` är indexet för rätt alternativ med början på 0. Det får finnas 1–50 frågor, 2–26 alternativ per fråga och högst 500 tecken i varje fråga eller alternativ. Kontrollera innehållet och rättigheterna innan publicering; de medföljande frågorna är exempel.
+Alla frågor finns i `quiz/fragor.json`. Lägg till frågor i listan `fragor`; nya kategorinamn dyker automatiskt upp i valmenyn. Nivån måste vara exakt `Grön`, `Orange` eller `Violett`. Varje försök drar slumpmässigt högst fem olika frågor ur den valda kombinationen; finns färre används alla, och finns inga går det inte att starta.
 
-En valfri bild anges exempelvis som `"bild": { "src": "bilder/karttecken.png", "alt": "Beskrivning av bilden" }`. Lägg filen i `bilder`; sökvägen använder bokstäver, siffror, punkt, understreck, bindestreck och snedstreck. Alternativtexten ska beskriva bilden utan att avslöja svaret. Publicera endast bilder ni har rätt att använda.
+Så här kan en fråga se ut:
 
-Ändra startsidans texter i `startside-text.json` och behåll fältnamnen. `{antal}` i `quizInfo` ersätts med antalet frågor. Quizets titel och beskrivning finns i quizfilen. Texterna under frågorna och på resultatsidan finns i `app.js`. Ett nytt quiz publiceras genom att ändra filerna och publicera om webbplatsen; det finns ingen automatisk veckoschemaläggning.
+```json
+{
+  "id": "karta-001",
+  "kategori": "Kartan",
+  "niva": "Grön",
+  "fraga": "Vad hjälper kompassen dig att hitta?",
+  "alternativ": ["Norr", "Starttiden", "Målets öppettid"],
+  "rattSvar": 0,
+  "forklaring": "Kompassnålen hjälper dig att hitta norr.",
+  "support": "Fundera på vilken riktning kompassnålen visar.",
+  "bild": "./bilder/kompass.png",
+  "bildAlt": "En kompass",
+  "kalla": "https://exempel.se/kalla"
+}
+```
 
-## Förbered innan insamling aktiveras
+Varje `id` måste vara unikt i hela filen och bestå av högst 100 bokstäver A–Z, siffror, bindestreck eller understreck. Kategorin är en icke-tom text på högst 100 tecken utan inledande eller avslutande blanksteg; använd samma stavning för frågor i samma kategori. `rattSvar` är indexet för rätt alternativ med början på 0. Använd 2–26 alternativ och högst 500 tecken i fråga, alternativ och förklaring.
 
-1. Granska och komplettera integritetstexten i `intergrity.html`, särskilt mottagare/biträden och eventuella överföringar. Bedöm rättslig grund och intresseavvägning, barns deltagande samt användningen av GitHub Pages, Google och Cloudflare. Säkerställ tillämpliga avtal och informera om databehandlingen. Låt ansvarig granska texten innan insamlingen aktiveras.
-2. Skapa ett privat Google-kalkylark och ett blad som heter `Svar`. Skriv rubrikerna `Tidpunkt`, `Försöks-ID`, `Quiz-ID`, `E-post`, `Fråge-ID`, `Fråga`, `Svar`, `Rätt` i rad 1. Begränsa åtkomst och bestäm rutiner för gallring, incidenter och hantering av registrerades önskemål. Gallring sker **inte** automatiskt.
-3. Skapa ett Cloudflare-konto och en Turnstile-widget. Registrera den faktiska värddomänen för GitHub Pages, exempelvis `anvandare.github.io` utan sökväg. Välj en widget som kan visa en utmaning. Spara den offentliga site key för webbplatsen och den hemliga secret key separat. Gratisnivåer och kvoter kan ändras.
-4. Skapa ett Apps Script-projekt med innehållet i `Code.gs`. Under projektinställningar, lägg till Script Properties `SPREADSHEET_ID` (kalkylarkets ID), `TURNSTILE_SECRET` (hemliga nyckeln) och `TURNSTILE_HOSTNAME` (exakt värdnamn som verifieringen ska rapportera). Lägg aldrig den hemliga nyckeln i repot, i `config.json`, eller i webbläsarkod. Begränsa vem som kan redigera skriptet.
-5. Distribuera skriptet som webbapp som körs som ägaren och är tillgänglig för deltagarna. Godkänn åtkomst till kalkylarket och externa förfrågningar. Kopiera `/exec`-adressen. Vid ändring av skriptet måste webbappsdistributionen uppdateras till den nya versionen.
-6. Konfigurera GitHub Pages för repot. Uppdatera `config.json` med `saveUrl`, `turnstileSiteKey` och `integritetsUrl` (publicerad HTTPS-adress eller relativ sökväg till integritetstexten). Sätt `insamlingAktiv` till `true` **först när förutsättningarna är uppfyllda**. Filen är publik och får bara innehålla offentliga värden.
-7. Testa på den publicerade adressen med en testadress och testdata. Verifiera widget, sparande, dubbelförsök efter nätverksfel, flera försök, nekad/utgången verifiering, privat åtkomst till arket och mobil/tangentbord. Radera testdata enligt rutinerna. Kontrollera att meddelandet om sparande visas först när servern bekräftar det. Om webbläsaren blockerar Turnstile eller nätverket kan försök inte sparas.
+`support` är valfri, icke-tom text på högst 500 tecken som visas vid fel svar i stället för standardtexten `felSvar` i `statisk-text.json`. Formulera den utan att avslöja rätt svar.
 
-Varje svar sparas som en rad med samma slumpmässiga försöks-ID och serverns tidpunkt. Vid försök att spara igen används samma ID men en ny Turnstile-verifiering. Servern låser skrivningen och ignorerar ett ID som redan finns. Utan serverbekräftelse kan användaren försöka igen; om sidan stängs går det osparade försöket förlorat.
+`bild` och `bildAlt` är valfria tillsammans: utelämna båda när ingen bild används. Bildsökvägen är relativ till webbplatsens rot, ska börja med `bilder/` eller `./bilder/` och får innehålla bokstäver A–Z, siffror, punkt, understreck, bindestreck och snedstreck, men inga `..`-segment. Lägg själva bildfilen på motsvarande plats; en sökväg i JSON skapar inte en bild. `bildAlt` är alternativtexten och ska beskriva bilden utan att avslöja svaret. Kontrollera att bilderna finns och får publiceras. `kalla` är valfri källinformation i JSON-filen och visas inte i appen.
 
-## Säkerhetsbegränsningar och drift
+När du ber ChatGPT skapa frågor: ge den ett exempel ovan och be om objekt med samma fält, unika ID:n, giltiga nivåer och bara bildsökvägar till bilder som faktiskt levereras separat. Lägg in objekten i `fragor` utan att ta bort befintliga frågor. Granska alla fakta, rätt svar, förklaringar och bildrättigheter innan publicering. De medföljande frågorna är exempel och behöver granskas.
 
-Apps Script verifierar varje Turnstile-token med Cloudflares Siteverify och kontrollerar värdnamn och action innan något sparas. Servern validerar format och storlek och skyddar celler mot formeltolkning. Detta bromsar enkla automatiserade inskick, men är inte ett fullständigt missbruksskydd:
-
-- Apps Script-adressen är publik. Anrop når och belastar fortfarande Google innan verifieringen misslyckas; kvoter eller tjänst kan överbelastas. Arkitekturen har ingen tillförlitlig IP-baserad hastighetsbegränsning.
-- Turnstile kan kringgås av människor eller avancerade angripare. Token är avsedda för engångsbruk men Cloudflare beskriver en kort fördröjning i skyddet mot parallell återanvändning. Adresser verifieras inte, data kan vara falska och klientens rättning kan manipuleras. Använd inte resultat som bevis för prestation.
-- Varje inskick är upp till 30 000 byte och max 50 svar, men det finns ingen total gräns för antal försök eller lagring. Följ upp kvoter och misstänkta inskick, och stäng insamlingen vid missbruk.
-- En frontend-konfiguration kan inte skydda servern: även när `insamlingAktiv` är `false` kan en tidigare distribuerad Apps Script-adress anropas direkt. Inaktivera webbappsdistributionen eller rotera/ta bort `TURNSTILE_SECRET` om insamlingen ska stoppas.
-- Appar, webbläsare, nätverk och externa tjänster kan fallera; inga lagrings- eller tillgänglighetsgarantier ges. Klientens quizfil och facit är offentliga. GitHub Pages är publikt: publicera aldrig hemligheter eller deltagardata där.
-
-En Cloudflare Worker framför Apps Script skulle kunna ge central hastighetsbegränsning och tidigt avvisa trafik innan den når Google, men kräver mer konfiguration och underhåll. För att faktiskt skydda ursprunget måste Apps Script också kräva en hemlighet som bara Workern känner till, och den publika Apps Script-adressen får inte kunna användas förbi detta skydd. Även då kan direkta anrop belasta Apps Script-kvoten; skydd och kostnadsfria kvoter måste utvärderas mot faktisk trafik. Överväg detta om spam, kvotutnyttjande eller tillgänglighet blir ett problem.
+Ändra appens texter i `statisk-text.json` och behåll fältnamnen. Använd `{nummer}` och `{antal}` i `fragaFramsteg`; `{forklaring}` i `rattSvar`; samt `{ratt}`, `{antal}` och `{procent}` i `resultatSammanfattning`. De ersätts med aktuella värden. Integritetssidans text redigeras separat i `intergrity.html`. Feltexter för oläsbara JSON-filer finns i `app.js`.
