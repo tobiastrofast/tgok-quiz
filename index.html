@@ -30,10 +30,7 @@
         <p id="quiz-description"></p>
         <p class="quiz-meta" id="quiz-meta"></p>
         <form id="start-form">
-          <label id="email-label" for="email"></label>
-          <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
           <p class="privacy" id="privacy-text"></p>
-          <p class="privacy" id="privacy-link-container" hidden><a id="privacy-link">Läs integritetsinformationen</a></p>
           <button type="submit" class="button primary" id="start-button" disabled><span id="start-button-text"></span> <span aria-hidden="true">→</span></button>
         </form>
         <p id="start-note" class="small-note"></p>
@@ -59,9 +56,9 @@
         <p class="eyebrow">BRA JOBBAT!</p>
         <h1 id="result-title" tabindex="-1">Tack för att du var med!</h1>
         <p id="result-summary" class="lead"></p>
-        <p id="save-status" class="save-status" role="status"></p>
-        <div id="turnstile-widget"></div>
-        <button id="retry-save" class="button secondary" type="button" hidden>Försök spara igen</button>
+        <h2 id="result-rating"></h2>
+        <p id="result-message"></p>
+        <p class="small-note">Djuren är inspirerade av Svensk Orienterings utvecklingsmärken. Quizresultatet är inte ett utvecklingsmärke och mäter inte din orienteringsnivå.</p>
         <button id="restart" class="button primary" type="button">Prova igen <span aria-hidden="true">↻</span></button>
       </div>
     </section>

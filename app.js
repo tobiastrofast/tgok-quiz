@@ -2,15 +2,9 @@
 
 const $ = id => document.getElementById(id);
 let quiz;
-let config;
-let email = "";
 let index = 0;
-let responses = [];
+let correctAnswers = 0;
 let selected = null;
-let submission;
-let saving = false;
-let widgetId = null;
-let turnstileLoading = null;
 
 function show(section) {
   for (const id of ["start", "game", "result"]) $(id).hidden = id !== section;
@@ -31,26 +25,10 @@ function validQuiz(data) {
         /^bilder\/[a-zA-Z0-9_./-]+$/.test(q.bild.src) && !q.bild.src.split("/").includes(".."))));
 }
 
-function validConfig(data) {
-  if (!data || typeof data.insamlingAktiv !== "boolean") return false;
-  if (!data.insamlingAktiv) return true;
-  try {
-    const save = new URL(data.saveUrl);
-    const privacy = new URL(data.integritetsUrl, location.href);
-    return save.protocol === "https:" && save.hostname === "script.google.com" &&
-      /^\/macros\/s\/[^/]+\/exec$/.test(save.pathname) && !save.search && !save.hash &&
-      typeof data.turnstileSiteKey === "string" && data.turnstileSiteKey.trim().length > 0 &&
-      typeof data.integritetsUrl === "string" && data.integritetsUrl.trim().length > 0 &&
-      (privacy.protocol === "https:" || (privacy.origin === location.origin && privacy.protocol === "http:"));
-  } catch {
-    return false;
-  }
-}
-
 function validStartText(data) {
   const fields = ["sidtitel", "logotypAlt", "namnForstaDel", "namnAndraDel", "slogan",
     "klubbnamn", "rubrik", "rubrikBetoning", "introduktion", "quizEtikett", "quizInfo",
-    "epostEtikett", "epostExempel", "integritetPrototyp", "integritetAktiv",
+    "integritet",
     "startknapp", "startnotis", "sidfotNamn", "sidfotText"];
   return data && fields.every(field => typeof data[field] === "string") &&
     Array.isArray(data.fordelar) &&
@@ -63,15 +41,11 @@ function renderStartText(data) {
   const fields = {
     "brand-first": "namnForstaDel", "brand-second": "namnAndraDel", tagline: "slogan",
     "club-name": "klubbnamn", "intro-heading": "rubrik", "intro-highlight": "rubrikBetoning",
-    "intro-text": "introduktion", "quiz-label": "quizEtikett", "email-label": "epostEtikett",
+    "intro-text": "introduktion", "quiz-label": "quizEtikett", "privacy-text": "integritet",
     "start-button-text": "startknapp", "start-note": "startnotis",
     "footer-name": "sidfotNamn", "footer-text": "sidfotText"
   };
   for (const [id, field] of Object.entries(fields)) $(id).textContent = data[field];
-  $("email").placeholder = data.epostExempel;
-  $("privacy-text").textContent = config.insamlingAktiv ? data.integritetAktiv : data.integritetPrototyp;
-  $("privacy-link-container").hidden = !config.insamlingAktiv;
-  if (config.insamlingAktiv) $("privacy-link").href = config.integritetsUrl;
   $("quiz-meta").textContent = data.quizInfo.replaceAll("{antal}", quiz.fragor.length);
   $("features").replaceChildren(...data.fordelar.map(item => {
     const row = document.createElement("div");
@@ -94,15 +68,12 @@ async function loadStart() {
         throw new Error(`${path} innehåller inte giltig JSON.`);
       }
     };
-    const [quizData, startText, configData] = await Promise.all([
-      loadJson("quiz/aktuellt.json"), loadJson("startside-text.json"), loadJson("config.json")
+    const [quizData, startText] = await Promise.all([
+      loadJson("quiz/aktuellt.json"), loadJson("startside-text.json")
     ]);
     if (!validQuiz(quizData)) throw new Error("Quizfilen har ett ogiltigt format.");
     if (!validStartText(startText)) throw new Error("startside-text.json har ett ogiltigt format.");
-    if (!validConfig(configData)) throw new Error("config.json har en ogiltig konfiguration.");
-    if (configData.insamlingAktiv && !globalThis.crypto?.randomUUID) throw new Error("Webbläsaren kan inte skapa säkra försöks-ID:n.");
     quiz = quizData;
-    config = configData;
     renderStartText(startText);
     $("quiz-title").textContent = quiz.titel;
     $("quiz-description").textContent = quiz.beskrivning;
@@ -156,7 +127,7 @@ function selectAnswer(answerIndex) {
   if (selected !== null) return;
   const q = quiz.fragor[index];
   selected = answerIndex;
-  responses.push({ fragId: q.id, fraga: q.fraga, svar: q.alternativ[answerIndex], ratt: answerIndex === q.rattSvar });
+  if (answerIndex === q.rattSvar) correctAnswers++;
   const buttons = $("answers").querySelectorAll("button");
   buttons.forEach(button => { button.disabled = true; });
   buttons[answerIndex].classList.add(answerIndex === q.rattSvar ? "selected" : "wrong");
@@ -168,95 +139,21 @@ function selectAnswer(answerIndex) {
   $("next-button").hidden = false;
 }
 
-function loadTurnstile() {
-  if (typeof window.turnstile?.render === "function") return Promise.resolve();
-  if (turnstileLoading) return turnstileLoading;
-  turnstileLoading = new Promise((resolve, reject) => {
-    const script = document.createElement("script");
-    const timeout = setTimeout(() => {
-      script.remove();
-      reject(new Error("Verifieringen tog för lång tid."));
-    }, 15000);
-    script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
-    script.onload = () => {
-      clearTimeout(timeout);
-      if (typeof window.turnstile?.render === "function") resolve();
-      else reject(new Error("Verifieringen kunde inte laddas."));
-    };
-    script.onerror = () => {
-      clearTimeout(timeout);
-      script.remove();
-      reject(new Error("Verifieringen kunde inte laddas."));
-    };
-    document.head.append(script);
-  }).catch(error => {
-    turnstileLoading = null;
-    throw error;
-  });
-  return turnstileLoading;
-}
-
-async function beginVerification() {
-  if (saving) return;
-  const attempt = submission;
-  $("retry-save").hidden = true;
-  $("save-status").textContent = "Kontrollerar att du inte är en robot …";
-  try {
-    await loadTurnstile();
-    if (submission !== attempt) return;
-    if (widgetId !== null) window.turnstile.remove(widgetId);
-    widgetId = window.turnstile.render("#turnstile-widget", {
-      sitekey: config.turnstileSiteKey,
-      action: "quiz_submit",
-      callback: token => { if (submission === attempt) saveResult(token); },
-      "error-callback": () => { if (submission === attempt && !saving) verificationError(); },
-      "expired-callback": () => { if (submission === attempt && !saving) verificationError(); }
-    });
-  } catch {
-    if (submission === attempt) verificationError();
-  }
-}
-
-function verificationError() {
-  $("save-status").textContent = "Verifieringen misslyckades. Försök igen.";
-  $("retry-save").hidden = false;
-}
-
-async function saveResult(token) {
-  if (saving) return;
-  saving = true;
-  $("retry-save").hidden = true;
-  $("save-status").textContent = "Sparar ditt deltagande …";
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 15000);
-  try {
-    const response = await fetch(config.saveUrl, {
-      method: "POST",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify({ ...submission, token }),
-      signal: controller.signal
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const result = await response.json();
-    if (result.status !== "ok") throw new Error(result.message || "Okänt serverfel");
-    $("save-status").textContent = "Ditt deltagande har sparats. Tack!";
-    if (widgetId !== null) window.turnstile.remove(widgetId);
-    widgetId = null;
-  } catch (error) {
-    $("save-status").textContent = "Det gick inte att bekräfta att svaret sparades. Du kan försöka igen.";
-    $("retry-save").hidden = false;
-  } finally {
-    clearTimeout(timeout);
-    saving = false;
-  }
+function resultRating(correct, total) {
+  const ratio = correct / total;
+  if (ratio === 1) return { animal: "Älgen", message: "Alla rätt! Vilket fint quizresultat!" };
+  if (ratio >= 0.8) return { animal: "Björnen", message: "Riktigt bra jobbat! Du hittade många rätt." };
+  if (ratio >= 0.6) return { animal: "Räven", message: "Bra jobbat! Du hittade många rätt på vägen." };
+  if (ratio >= 0.4) return { animal: "Ugglan", message: "Bra kämpat! Du har upptäckt flera saker." };
+  if (ratio >= 0.2) return { animal: "Igelkotten", message: "Bra kämpat! Fortsätt upptäcka och prova igen." };
+  return { animal: "Kotten", message: "Bra att du var med! Varje försök är en chans att lära sig något nytt." };
 }
 
 $("start-form").addEventListener("submit", event => {
   event.preventDefault();
   if (!quiz) return;
-  email = $("email").value.trim();
   index = 0;
-  responses = [];
+  correctAnswers = 0;
   show("game");
   renderQuestion();
 });
@@ -266,26 +163,14 @@ $("next-button").addEventListener("click", () => {
   index++;
   if (index < quiz.fragor.length) return renderQuestion();
   show("result");
-  const correct = responses.filter(response => response.ratt).length;
-  $("result-summary").textContent = `Du klarade ${correct} av ${quiz.fragor.length} frågor. Varje försök räknas!`;
+  const percent = Math.round(correctAnswers / quiz.fragor.length * 1000) / 10;
+  const rating = resultRating(correctAnswers, quiz.fragor.length);
+  $("result-summary").textContent = `Du fick ${correctAnswers} av ${quiz.fragor.length} rätt (${percent.toLocaleString("sv-SE")} %).`;
+  $("result-rating").textContent = rating.animal;
+  $("result-message").textContent = rating.message;
   $("result-title").focus();
-  $("retry-save").hidden = true;
-  if (!config.insamlingAktiv) {
-    $("save-status").textContent = "Prototypläge: ditt försök har inte sparats.";
-    return;
-  }
-  submission = { forsokId: crypto.randomUUID(), quizId: quiz.id, epost: email, svar: responses };
-  beginVerification();
 });
-$("retry-save").addEventListener("click", beginVerification);
 $("restart").addEventListener("click", () => {
-  if (saving) return;
-  if (widgetId !== null) {
-    window.turnstile.remove(widgetId);
-    widgetId = null;
-  }
-  submission = null;
-  $("turnstile-widget").replaceChildren();
   show("start");
   $("start-button").focus();
 });
