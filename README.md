@@ -1,6 +1,6 @@
 # TGOK Quiz
 
-Ett svenskt, mobilanpassat orienteringsquiz för GitHub Pages. Deltagaren börjar på startsidan, får omedelbar återkoppling och kan prova igen. Frågor och startsidetexter ligger i JSON.
+Ett svenskt, mobilanpassat orienteringsquiz för GitHub Pages. Deltagaren väljer kategori och nivå på startsidan, får omedelbar återkoppling och kan prova igen. Frågor och appens texter ligger i JSON.
 
 Quizet frågar inte efter e-post och skickar eller sparar inte svar eller resultat. Resultatet beräknas i webbläsaren. Webbhotellet kan däremot behandla tekniska uppgifter som IP-adresser; se [integritetsinformationen](intergrity.html).
 
@@ -12,14 +12,32 @@ Publicera filerna från repositoryts rot med GitHub Pages. Se [SETUP.md](SETUP.m
 
 ## Ändra quiz och texter
 
-Redigera `quiz/aktuellt.json`. Använd ett nytt, stabilt quiz-ID för varje nytt quiz och unika fråge-ID:n inom quizet. ID:n får innehålla bokstäverna A–Z, siffror, bindestreck och understreck, högst 100 tecken. `rattSvar` är indexet för rätt alternativ med början på 0. Det får finnas 1–50 frågor, 2–26 alternativ per fråga och högst 500 tecken i varje fråga eller alternativ. Kontrollera innehållet och rättigheterna innan publicering; de medföljande frågorna är exempel.
+Alla frågor finns i `quiz/fragor.json`. Lägg till frågor i listan `fragor`; nya kategorinamn dyker automatiskt upp i valmenyn. Nivån måste vara exakt `Grön`, `Orange` eller `Violett`. Varje försök drar slumpmässigt högst fem olika frågor ur den valda kombinationen; finns färre används alla, och finns inga går det inte att starta.
 
-En valfri bild anges exempelvis som `"bild": { "src": "bilder/karttecken.png", "alt": "Beskrivning av bilden" }`. Lägg filen i `bilder`; sökvägen använder bokstäver, siffror, punkt, understreck, bindestreck och snedstreck. Alternativtexten ska beskriva bilden utan att avslöja svaret. Publicera endast bilder ni har rätt att använda.
+Så här kan en fråga se ut:
 
-Ändra startsidans texter i `startside-text.json` och behåll fältnamnen. `{antal}` i `quizInfo` ersätts med antalet frågor. Quizets titel och beskrivning finns i quizfilen. Texterna under frågorna och på resultatsidan finns i `app.js`. Ett nytt quiz publiceras genom att ändra filerna och publicera om webbplatsen; det finns ingen automatisk veckoschemaläggning.
+```json
+{
+  "id": "karta-001",
+  "kategori": "Kartan",
+  "niva": "Grön",
+  "fraga": "Vad hjälper kompassen dig att hitta?",
+  "alternativ": ["Norr", "Starttiden", "Målets öppettid"],
+  "rattSvar": 0,
+  "forklaring": "Kompassnålen hjälper dig att hitta norr.",
+  "support": "Fundera på vilken riktning kompassnålen visar.",
+  "bild": "./bilder/kompass.png",
+  "bildAlt": "En kompass",
+  "kalla": "https://exempel.se/kalla"
+}
+```
 
-## Omdömen
+Varje `id` måste vara unikt i hela filen och bestå av högst 100 bokstäver A–Z, siffror, bindestreck eller understreck. Kategorin är en icke-tom text på högst 100 tecken utan inledande eller avslutande blanksteg; använd samma stavning för frågor i samma kategori. `rattSvar` är indexet för rätt alternativ med början på 0. Använd 2–26 alternativ och högst 500 tecken i fråga, alternativ och förklaring.
 
-Djurnamnen är inspirerade av [Svensk Orienterings utvecklingsmärken](https://www.orientering.se/forening/foreningen/barn-ungdom/klubbaktiviteter-material/utvecklingsmarken/). Quizets egna gränser är 0–under 20 % Kotten, 20–under 40 % Igelkotten, 40–under 60 % Ugglan, 60–under 80 % Räven, 80–under 100 % Björnen och exakt 100 % Älgen. Gränserna baseras på den exakta andelen rätt, inte den avrundade procentsatsen som visas.
+`support` är valfri, icke-tom text på högst 500 tecken som visas vid fel svar i stället för standardtexten `felSvar` i `statisk-text.json`. Formulera den utan att avslöja rätt svar.
 
-Detta är lekfulla quizomdömen, inte förbundets märken: utvecklingsmärkena bygger på orienteringsfärdigheter och övningar, inte på resultatet i detta quiz.
+`bild` och `bildAlt` är valfria tillsammans: utelämna båda när ingen bild används. Bildsökvägen är relativ till webbplatsens rot, ska börja med `bilder/` eller `./bilder/` och får innehålla bokstäver A–Z, siffror, punkt, understreck, bindestreck och snedstreck, men inga `..`-segment. Lägg själva bildfilen på motsvarande plats; en sökväg i JSON skapar inte en bild. `bildAlt` är alternativtexten och ska beskriva bilden utan att avslöja svaret. Kontrollera att bilderna finns och får publiceras. `kalla` är valfri källinformation i JSON-filen och visas inte i appen.
+
+När du ber ChatGPT skapa frågor: ge den ett exempel ovan och be om objekt med samma fält, unika ID:n, giltiga nivåer och bara bildsökvägar till bilder som faktiskt levereras separat. Lägg in objekten i `fragor` utan att ta bort befintliga frågor. Granska alla fakta, rätt svar, förklaringar och bildrättigheter innan publicering. De medföljande frågorna är exempel och behöver granskas.
+
+Ändra appens texter i `statisk-text.json` och behåll fältnamnen. Använd `{nummer}` och `{antal}` i `fragaFramsteg`; `{forklaring}` i `rattSvar`; samt `{ratt}`, `{antal}` och `{procent}` i `resultatSammanfattning`. De ersätts med aktuella värden. Integritetssidans text redigeras separat i `intergrity.html`. Feltexter för oläsbara JSON-filer finns i `app.js`.

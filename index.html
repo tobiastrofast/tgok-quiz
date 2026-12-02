@@ -18,7 +18,6 @@
   <main class="shell">
     <section id="start" class="start-layout">
       <div class="intro">
-        <p class="eyebrow"><span aria-hidden="true">◆</span> <span id="club-name"></span></p>
         <h1><span id="intro-heading"></span> <em id="intro-highlight"></em></h1>
         <p id="intro-text" class="lead"></p>
         <div id="features" class="features"></div>
@@ -26,44 +25,43 @@
       <div class="card start-card">
         <div class="card-accent"></div>
         <p id="quiz-label" class="eyebrow"></p>
-        <h2 id="quiz-title">Laddar quiz …</h2>
         <p id="quiz-description"></p>
-        <p class="quiz-meta" id="quiz-meta"></p>
         <form id="start-form">
+          <label id="category-label" for="category"></label>
+          <select id="category" name="category"></select>
+          <label id="level-label" for="level"></label>
+          <select id="level" name="level"></select>
+          <p class="selection-error" id="selection-status" role="status" hidden></p>
           <p class="privacy" id="privacy-text"></p>
           <button type="submit" class="button primary" id="start-button" disabled><span id="start-button-text"></span> <span aria-hidden="true">→</span></button>
         </form>
-        <p id="start-note" class="small-note"></p>
       </div>
     </section>
 
     <section id="game" class="game" hidden aria-labelledby="question-text">
       <div class="progress-label"><span id="progress-text"></span><span id="progress-percent"></span></div>
-      <div class="progress-track" role="progressbar" aria-label="Framsteg" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
       <div class="card question-card">
         <p class="eyebrow"><span class="control-symbol" aria-hidden="true"></span> <span id="question-theme"></span></p>
         <h1 id="question-text" tabindex="-1"></h1>
         <img id="question-image" class="question-image" alt="" hidden>
         <div id="answers" class="answers"></div>
         <div id="feedback" class="feedback" role="status" hidden></div>
-        <button id="next-button" class="button primary" type="button" hidden>Nästa fråga <span aria-hidden="true">→</span></button>
+        <button id="next-button" class="button primary" type="button" hidden></button>
       </div>
     </section>
 
     <section id="result" class="game" hidden aria-labelledby="result-title">
       <div class="card result-card">
         <div class="result-icon" aria-hidden="true">✓</div>
-        <p class="eyebrow">BRA JOBBAT!</p>
-        <h1 id="result-title" tabindex="-1">Tack för att du var med!</h1>
+        <p id="result-label" class="eyebrow"></p>
+        <h1 id="result-title" tabindex="-1"></h1>
         <p id="result-summary" class="lead"></p>
-        <h2 id="result-rating"></h2>
-        <p id="result-message"></p>
-        <p class="small-note">Djuren är inspirerade av Svensk Orienterings utvecklingsmärken. Quizresultatet är inte ett utvecklingsmärke och mäter inte din orienteringsnivå.</p>
-        <button id="restart" class="button primary" type="button">Prova igen <span aria-hidden="true">↻</span></button>
+        <button id="restart" class="button primary" type="button"></button>
       </div>
     </section>
     <p id="error" class="error" role="alert" hidden></p>
   </main>
-  <footer><span id="footer-name"></span> · <span id="footer-text"></span> · <a href="intergrity.html">Integritetsinformation</a></footer>
+  <footer><span id="footer-name"></span> · <span id="footer-text"></span></footer>
 </body>
 </html>

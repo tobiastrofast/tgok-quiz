@@ -18,9 +18,9 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#f7
 .card{background:#fff;border:1px solid #e0e8dd;border-radius:22px;box-shadow:0 12px 35px #203b2512;overflow:hidden}
 .start-card{padding:32px;position:relative}.card-accent{position:absolute;height:6px;inset:0 0 auto;background:linear-gradient(90deg,#087d3b 75%,#f28a20 75%)}
 h2{font-size:1.8rem;line-height:1.2;letter-spacing:-.03em;margin:12px 0}#quiz-description{color:#607064}
-.quiz-meta{font-weight:700;color:#087d3b;margin:20px 0}form label{display:block;font-weight:700;margin-bottom:8px}
-input{width:100%;font:inherit;border:1.5px solid #b6c8b7;border-radius:10px;padding:13px 14px;color:#14251a;background:white}
-input:focus-visible,button:focus-visible{outline:3px solid #f29a32;outline-offset:3px}
+.selection-error{font-weight:700;color:#85421b;margin:12px 0}form label{display:block;font-weight:700;margin-bottom:8px}
+select{width:100%;font:inherit;border:1.5px solid #b6c8b7;border-radius:10px;padding:13px 14px;color:#14251a;background:white;margin-bottom:16px}
+select:focus-visible,button:focus-visible{outline:3px solid #f29a32;outline-offset:3px}
 .privacy,.small-note{font-size:.83rem;color:#5a6c5e}.privacy{margin:10px 0 20px}.small-note{text-align:center;margin:15px 0 0}
 .button{font:inherit;font-weight:750;border:0;border-radius:11px;padding:14px 20px;cursor:pointer}.primary{background:#087d3b;color:#fff;width:100%;display:flex;justify-content:center;gap:12px;align-items:center}.primary:hover{background:#05622e}.primary:disabled{opacity:.55;cursor:not-allowed}.secondary{background:#e5f2e3;color:#075c2b;width:100%;margin-bottom:10px}
 .game{max-width:680px;margin:auto}.progress-label{display:flex;justify-content:space-between;font-size:.9rem;font-weight:700}.progress-track{height:9px;background:#dce7da;border-radius:10px;margin:10px 0 24px;overflow:hidden}#progress-fill{height:100%;background:#0b9a49;transition:width .2s}

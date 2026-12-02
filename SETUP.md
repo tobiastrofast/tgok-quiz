@@ -4,7 +4,7 @@
 
 1. Lägg webbplatsens filer på publiceringsbranchen, normalt `main`. I GitHub-repositoryt öppnar du **Settings > Pages**, väljer **Deploy from a branch**, publiceringsbranchen och `/ (root)` och sparar.
 2. Vänta på publiceringen och öppna HTTPS-adressen som GitHub visar. Om en egen domän används, kontrollera även den.
-3. Genomför quizet, prova både rätt och fel svar samt knappen **Prova igen**. Kontrollera länken till integritetsinformationen och att inga e-postfält eller inskick finns.
+3. Genomför quizet, prova både rätt och fel svar samt knappen **Prova igen**. Kontrollera att inga e-postfält eller inskick finns.
 
 Inga Google- eller Cloudflare-konton behövs för denna version av appen. Github Pages eller annan webbserver kan fortfarande logga tekniska uppgifter, exempelvis IP-adresser. Granska [integritetsinformationen](intergrity.html) mot den faktiska driftsmiljön innan publicering.
 
